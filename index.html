@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="vieport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Demo (в стиле Dodo)</title>
+</head>
+<body>
+<header class="site-dodopizza">
+        <div class="container header-inner">
+            <a class="logo" href="#">
+            <img src="https://anderbot.com/wp-content/uploads/2018/09/Dodo-Pitstsa-768x403.jpg" alt="Логотип">
+            </a>
+        </div>
+</header>
+<section class="pizza-menu">
+  <h2>Пицца</h2>
+  <div class="pizza-grid">
+
+    <div class="pizza-card">
+      <img src="https://media.dodostatic.net/image/r:584x584/0199614b292176fc85eb1c82ac2b70ef.avif" alt="Пицца Терияки">
+      <h3>Терияки</h3>
+      <p>Цыплёнок, красный лук, сладкий перец, соус терияки, сыр моцарелла и фирменный соус альфредо</p>
+      <div class="pizza-bottom">
+        <span class="price">от 435 сом</span>
+        <button>Выбрать</button>
+      </div>
+    </div>
+
+    <div class="pizza-card">
+      <img src="https://media.dodostatic.net/image/r:584x584/0198cc26b1c776668f088e071d002fa3.avif" alt="Пицца Пикантные колбаски">
+      <h3>Пикантные колбаски</h3>
+      <p>Классические колбаски, лук красный, моцарелла, фирменный томатный соус</p>
+      <div class="pizza-bottom">
+        <span class="price">от 435 сом</span>
+        <button>Выбрать</button>
+      </div>
+    </div>
+
+    <div class="pizza-card">
+      <img src="https://media.dodostatic.net/image/r:584x584/0198cc5d9a9a76409b7591fe60781428.avif" alt="Пицца Чесночный цыплёнок">
+      <h3>Чесночный цыплёнок</h3>
+      <p>Цыплёнок, чеснок, томаты, моцарелла, фирменный соус альфредо</p>
+      <div class="pizza-bottom">
+        <span class="price">от 435 сом</span>
+        <button>Выбрать</button>
+      </div>
+    </div>
+
+    <div class="pizza-card">
+      <img src="https://media.dodostatic.net/image/r:584x584/11ee7d600bc7b9f1b6888af021e5c198.avif" alt="Пицца Сырная">
+      <h3>Сырная</h3>
+      <p>Моцарелла, смесь сыров чеддер и пармезан, соус альфредо</p>
+      <div class="pizza-bottom">
+        <span class="price">от 335 сом</span>
+        <button>Выбрать</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Горячая пицца — прямо сейчас</h1>
+          <p>Быстро, вкусно и с душой. Выберите свою пиццу и оформите заказ онлайн.</p>
+          <a href="#menu" class="btn-primary">Перейти в меню</a>
+        </div>
+        <div class="hero-image" role="img" aria-label="Ассорти пиццы">
+          <img src="" alt="Пицца" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>О нас</h2>
+      <p>Демо-пиццерия. Быстрая доставка, свежие ингредиенты и улыбчивые курьеры.</p>
+    </section>
+
+    <section id="contacts" class="container contacts">
+      <h2>Контакты</h2>
+      <p>Телефон: <a href="tel:+996708233098">+996708233098</a></p>
+      <p>Адрес: Улица</p>
+    </section>
+  </main>
+
+  <aside id="cart" class="cart" role="dialog" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="cart-inner">
+
+      <div id="cartItems" class="cart-items" aria-live="polite"></div>
+
+      <div class="cart-footer">
+        <div class="total">
+          <span>Итого:</span>
+          <strong id="cartTotal">0 ₽</strong>
+        </div>
+        <button id="checkoutBtn" class="btn-primary">Оформить заказ</button>
+      </div>
+    </div>
+  </aside>
+
+  <div id="checkoutModal" class="modal" role="dialog" aria-hidden="true" aria-labelledby="checkoutTitle">
+    <div class="modal-content">
+      <header>
+        <h3 id="checkoutTitle">Оформление заказа</h3>
+        <button class="modal-close" data-close>&times;</button>
+      </header>
+
+      <form id="checkoutForm">
+        <label>
+          Имя
+          <input type="text" name="name" required />
+        </label>
+
+        <label>
+          Телефон
+          <input type="tel" name="phone" required placeholder="+7..." />
+        </label>
+
+        <label>
+          Адрес доставки
+          <input type="text" name="address" required />
+        </label>
+
+        <label>
+          Комментарий (опционально)
+          <textarea name="comment" rows="3"></textarea>
+        </label>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn-primary">Подтвердить</button>
+          <button type="button" data-close class="btn-link">Отмена</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
